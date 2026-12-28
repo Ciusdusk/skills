@@ -1,28 +1,36 @@
-# Project Templates
+# Skills
 
-A language-independent starter repository for personal projects. It includes common engineering conventions, not a runtime or application framework.
+A personal collection of reusable agent skills built on the [Agent Skills specification](https://agentskills.io/specification), with Codex as the first validation environment.
 
-## Start a new project
+## Repository layout
 
-Use this repository as a GitHub template. Once it is enabled as a template and published, create an independent repository:
+Skills are organized by broad purpose, with one independent directory per skill:
 
-```sh
-gh repo create my-project --template Ciusdusk/project-templates --private --clone
+```text
+skills/
+└── <category>/
+    └── <skill-name>/
+        ├── SKILL.md
+        ├── scripts/       (optional)
+        ├── references/    (optional)
+        └── assets/        (optional)
 ```
 
-Replace this README with the new project's purpose and usage, fill in [project configuration](docs/project.md), and create or select that project's own Linear project before starting issue-based work. Do not copy the template's Linear identity into a derived project. The template does not grant permissions to push, create pull requests, or merge.
+Use categories such as `development`, `research`, and `productivity` when they contain actual skills. Each skill has a unique name across the collection. Add resources only when the skill needs them.
 
-## Included files
+## Use a skill
 
-- [AGENTS.md](AGENTS.md): entry point for coding agents.
-- [Project configuration](docs/project.md): replace the placeholders for each derived project.
-- [Issue conventions](docs/agents/issue-tracker.md): common Linear workflow.
-- [Development workflow](docs/agents/development-workflow.md): Git, verification, and review.
-- [Domain docs](docs/agents/domain.md): shared terminology and architecture decisions.
-- [PR template](.github/pull_request_template.md): standard PR sections.
+Select the required skill directory and install it using the target agent's supported installation method. This is the source repository, not an automatically discovered or synchronized skill installation. Check each skill's declared tools and prerequisites before use.
 
-## Template maintenance
+The repository has no shared runtime or package dependencies. A custom installer, automatic synchronization, and multi-agent compatibility guarantees are out of scope for the initial version.
 
-Only when maintaining the actual `Ciusdusk/project-templates` source repository, use [P-LNR-5](https://linear.app/xciusdusk/project/project-templates-a7a3f9149396) in Linear Team LNR. Derived repositories have their own Linear project and must not use P-LNR-5.
+## Development
 
-This base has no language dependencies. Add a complete language-specific template only when a real project requires it.
+- [Project configuration](docs/project.md)
+- [Agent entry point](AGENTS.md)
+- [Issue conventions](docs/agents/issue-tracker.md)
+- [Development workflow](docs/agents/development-workflow.md)
+- [Domain documentation](docs/agents/domain.md)
+- [PR template](.github/pull_request_template.md)
+
+Track work in the [Skills project in Linear](https://linear.app/xciusdusk/project/skills-b4d90ae29ff3).
