@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="448" viewBox="0 0 760 448" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#292925" role="img" aria-label="Issue to branch, development, local checks and commit. User approval required for push, PR creation and merge. Review or CI failure returns to development. Mark Done after acceptance.">
+<title>Development workflow</title>
+<rect width="760" height="448" fill="white"/>
+<defs>
+<marker id="wideArrow" markerWidth="9" markerHeight="10" orient="auto" refX="7" refY="5">
+<path d="M2 1L7 5L2 9" fill="none" stroke="#999a95"/>
+</marker>
+</defs>
+<g fill="#ba491c" font-weight="600">
+<rect fill="#fbf1eb" stroke="#ee9b79" x="13" y="56" width="90" height="52" rx="26"/>
+<text x="58" y="87">Issue</text>
+</g>
+<g fill="#417926" font-weight="600">
+<rect fill="#eff5ea" stroke="#99c885" x="149" y="56" width="114" height="52" rx="1"/>
+<text x="206" y="77.5">Create</text>
+<text x="206" y="96.5">Branch</text>
+</g>
+<g fill="#417926" font-weight="600">
+<rect fill="#eff5ea" stroke="#99c885" x="304" y="56" width="118" height="52" rx="1"/>
+<text x="363" y="87">Develop</text>
+</g>
+<g fill="#454641" font-weight="600">
+<rect fill="#f3f3f1" stroke="#afafa9" x="464" y="56" width="122" height="52" rx="1"/>
+<text x="525" y="87">Local Checks</text>
+</g>
+<g fill="#417926" font-weight="600">
+<rect fill="#eff5ea" stroke="#99c885" x="628" y="56" width="110" height="52" rx="1"/>
+<text x="683" y="87">Commit</text>
+</g>
+<g fill="#265da0" font-weight="600">
+<rect fill="#edf4fc" stroke="#8ab3e4" x="619" y="190" width="128" height="52" rx="1"/>
+<text x="683" y="221">Approve Push</text>
+</g>
+<g fill="#265da0" font-weight="600">
+<rect fill="#edf4fc" stroke="#8ab3e4" x="440" y="190" width="132" height="52" rx="1"/>
+<text x="506" y="211.5">Approve</text>
+<text x="506" y="230.5">PR Creation</text>
+</g>
+<g fill="#417926" font-weight="600">
+<rect fill="#eff5ea" stroke="#99c885" x="259" y="190" width="124" height="52" rx="1"/>
+<text x="321" y="221">Code Review</text>
+</g>
+<g fill="#454641" font-weight="600">
+<rect fill="#f3f3f1" stroke="#afafa9" x="259" y="310" width="124" height="52" rx="1"/>
+<text x="321" y="341">CI Checks</text>
+</g>
+<g fill="#265da0" font-weight="600">
+<rect fill="#edf4fc" stroke="#8ab3e4" x="441" y="310" width="142" height="52" rx="1"/>
+<text x="512" y="341">Approve Merge</text>
+</g>
+<g fill="#ba491c" font-weight="600">
+<rect fill="#fbf1eb" stroke="#ee9b79" x="638" y="310" width="90" height="52" rx="26"/>
+<text x="683" y="341">Done</text>
+</g>
+<path d="M109 82H142" stroke="#999a95" stroke-width="1.6" fill="none" marker-end="url(#wideArrow)"/>
+<path d="M269 82H297" stroke="#999a95" stroke-width="1.6" fill="none" marker-end="url(#wideArrow)"/>
+<path d="M428 82H457" stroke="#999a95" stroke-width="1.6" fill="none" marker-end="url(#wideArrow)"/>
+<path d="M592 82H621" stroke="#999a95" stroke-width="1.6" fill="none" marker-end="url(#wideArrow)"/>
+<path d="M683 114V183" stroke="#999a95" stroke-width="1.6" fill="none" marker-end="url(#wideArrow)"/>
+<path d="M613 216H579" stroke="#999a95" stroke-width="1.6" fill="none" marker-end="url(#wideArrow)"/>
+<path d="M434 216H390" stroke="#999a95" stroke-width="1.6" fill="none" marker-end="url(#wideArrow)"/>
+<path d="M321 248V303" stroke="#999a95" stroke-width="1.6" fill="none" marker-end="url(#wideArrow)"/>
+<path d="M389 336H434" stroke="#999a95" stroke-width="1.6" fill="none" marker-end="url(#wideArrow)"/>
+<path d="M589 336H631" stroke="#999a95" stroke-width="1.6" fill="none" marker-end="url(#wideArrow)"/>
+<path d="M253 336H140Q107 336 107 303V190Q107 152 145 152H330Q363 152 363 119V115" stroke="#999a95" stroke-width="1.6" fill="none" marker-end="url(#wideArrow)"/>
+<text font-size="14" font-style="italic" x="206" y="40">In Progress</text>
+<text font-size="14" font-style="italic" x="506" y="266">In Review</text>
+<text x="411" y="321">Pass</text>
+<text font-size="14" font-style="italic" x="683" y="386">Criteria met</text>
+<text x="181" y="239">Review or CI</text>
+<text x="181" y="260">failed</text>
+<text x="221" y="140">Fix &amp; retry</text>
+<g text-anchor="start" font-size="13">
+<rect x="160" y="416" width="10" height="10" rx="2" fill="#417926"/>
+<text x="176" y="426">Agent Task</text>
+<rect x="292" y="416" width="10" height="10" rx="2" fill="#265da0"/>
+<text x="308" y="426">User Approval</text>
+<rect x="447" y="416" width="10" height="10" rx="2" fill="#454641"/>
+<text x="463" y="426">Automated Check</text>
+</g>
+</svg>
