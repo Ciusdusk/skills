@@ -17,7 +17,7 @@ If an open PR already exists for the same source repository, head, and base, ret
 
 Inspect the commits and full diff against the current remote base (`git diff <base-ref>...HEAD`). Generate a concise title following repository conventions, or Conventional Commits when none are specified.
 
-Read `.github/pull_request_template.md` from the target repository root, or the repository's designated PR template. Preserve its required structure. If no template exists, explain the motivation, main changes, actual verification and limitations, material merge risks, and any relevant issue. Use a visual when it helps explain the change.
+Read `.github/pull_request_template.md` from the target repository root, or the repository's designated PR template. Preserve its required structure. If no template exists, explain the motivation, main changes, actual verification and limitations, material merge risks, and any relevant issue. When a visual materially improves review of a changed workflow, component relationship, or interaction, use the `draw-diagram` skill in Mermaid mode if available. Embed the verified fenced `mermaid` block in an appropriate section of the PR body. Keep trivial changes text-only. Include a Mermaid block in the proposed PR body only if it has been rendered and inspected successfully. If the skill or renderer is unavailable, or rendering fails, omit the Mermaid block entirely from the PR draft, use a clear text explanation, and disclose the limitation. Do not create repository assets or upload images automatically.
 
 Present the target repository, head and base branches, title, complete body, and intended PR state for explicit approval.
 
