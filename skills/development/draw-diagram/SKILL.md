@@ -15,9 +15,12 @@ Choose the smallest visual that communicates the main idea: a component diagram,
 
 Extract the essential elements and relationships from the source material. Distinguish terminal outcomes from feedback or retry paths. Omit details that do not help the intended audience understand the diagram.
 
-Follow [style.md](references/style.md). Use [the palette reference](assets/palette-reference.png) for component and workflow diagrams, and [the sequence reference](assets/sequence-reference.png) for sequence diagrams. Draw the diagram as SVG.
+Choose the output format for the intended destination. Use Mermaid for PR Markdown or when requested; use SVG and PNG by default for formal design diagrams or precise layouts. Follow the relevant guide:
 
-Render and inspect the result for readability, alignment, spacing, and accurate connections. Verify every decision branch against the source. Re-render after any refinement, then export the matching final SVG and PNG. Save generated files outside the repository unless the user requests a permanent documentation asset. If rendering is unavailable, explain the limitation.
+- **Mermaid:** [mermaid.md](references/mermaid.md). Return the fenced Mermaid source and, when possible, a rendered preview. Use native Markdown embedding rather than image uploads.
+- **SVG:** [style.md](references/style.md), [palette reference](assets/palette-reference.png), and [sequence reference](assets/sequence-reference.png). Export the matching final SVG and PNG.
+
+Render and inspect the selected diagram for readability, alignment, spacing, and accurate connections. Verify every decision branch against the source. Refine and re-render as needed. Save generated files outside the repository unless the user requests a permanent documentation asset. If rendering is unavailable, explain the limitation and do not represent unverified output as validated.
 
 ## Constraints
 

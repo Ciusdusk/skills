@@ -1,0 +1,7 @@
+# Mermaid for review
+
+Use GitHub-compatible Mermaid in a fenced `mermaid` code block. Preserve the PRTS role palette for flow and component diagrams using built-in Mermaid class definitions: inputs/outputs/external participants (fill #FBF0ED, border #EDB4A4, text #BC5033), core processing (fill #EFF5EA, border #BDD8A7, text #5B9235), tools/support/control (fill #F3F2F9, border #B7ACD9, text #6955AA). Use the native theme for canvas and connector rendering so the diagram stays readable in light and dark mode. Avoid custom CSS, HTML labels, and experimental syntax. For sequence diagrams, prefer supported native participant styling over fragile per-participant overrides.
+
+For workflows, start with `flowchart LR`. Keep the essential path short and horizontal, with nearby branches and clear exits. If it becomes too wide or tangled, group or split it into meaningful stages, or use a compact vertical layout when that is clearer. Use standard `sequenceDiagram` with horizontal participants and downward time. Show only the behavior relevant to the change; omit decorative panels, repeated prose, and unnecessary legends.
+
+Render and inspect at the expected review width. Correct overlapping labels, unclear branches, and excessive size. Return the exact source that was rendered, with any version or compatibility limitations. If rendering cannot be verified, return a text explanation for the PR body and report that the diagram was not verified. Do not include unrendered Mermaid source in the PR draft.

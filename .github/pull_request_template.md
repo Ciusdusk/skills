@@ -1,8 +1,8 @@
 ## Summary
-<!-- Why is this change needed? -->
+<!-- Why is this change needed? Use a visual when helpful. -->
 
 ## Changes
-<!-- Main changes, scoped to the issue. Use a visual when helpful. -->
+<!-- Main changes, scoped to the issue. -->
 
 ## Verification
 <!-- Actual checks and results, before/after evidence when available, and unresolved limitations. -->
