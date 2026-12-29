@@ -169,18 +169,22 @@ action never implies approval for the next.
      approval. If a push fails, investigate before retrying. Never force-push
      without explicit approval for that operation.
 2. **Create a PR** targeting `main`.
-   - Confirm no open PR already covers the branch. Follow the repository
-     PR template when available.
+   - Confirm no open PR already covers the branch.
+   - Use the `create-pr` skill when available, even if the user does not
+     name it. If unavailable, report the reason and follow this workflow.
    - Follow the [commit subject convention](#commit-messages) for the title.
      Use the Linear issue's type and summarize the entire PR, for example
      `docs(agents): refine development workflow (ENG-123)`.
-   - Write the description in English Markdown with four sections:
+   - Write the description in English Markdown following the repository
+     PR template when available. Otherwise, use four sections:
      - **Summary** explains why the change is needed.
      - **Changes** lists the main changes.
      - **Verification** describes the checks performed and their results.
      - **Related Issue** links to the Linear issue by its identifier.
    - Add **Design Decisions**, **Breaking Changes**, or **Screenshots** when
      they help reviewers understand the change.
+   - Present the target repository, head and base, title, complete body, and
+     intended PR state for explicit approval before creating it.
    - By default, open a PR for review after completing the agreed work.
      Open a draft earlier only when early feedback, coordination, or CI
      results would help. Keep the Linear issue In Progress while in draft.
