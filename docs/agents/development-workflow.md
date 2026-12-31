@@ -180,7 +180,8 @@ action never implies approval for the next.
      - **Summary** explains why the change is needed.
      - **Changes** lists the main changes.
      - **Verification** describes the checks performed and their results.
-     - **Related Issue** links to the Linear issue by its identifier.
+     - **Related Issue** links to the Linear issue with a clickable Markdown
+       link whose URL comes from Linear.
    - Add **Design Decisions**, **Breaking Changes**, or **Screenshots** when
      they help reviewers understand the change.
    - Present the target repository, head and base, title, complete body, and
