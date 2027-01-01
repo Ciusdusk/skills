@@ -11,4 +11,4 @@
 <!-- Reversibility and potential impact. Omit if trivial. -->
 
 ## Related Issue
-<!-- Link the Linear issue. -->
+<!-- Link the Linear issue using [ENG-123](<issue-url>). -->
