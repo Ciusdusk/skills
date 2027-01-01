@@ -6,8 +6,6 @@ issue. Keep `main` stable.
 Manage issues in Linear following the
 [issue tracker conventions](issue-tracker.md).
 
-![Development workflow](./assets/development-workflow.svg)
-
 ## Start development
 
 1. Read the Linear issue, dependencies, and acceptance
