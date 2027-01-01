@@ -1,0 +1,48 @@
+version: 1
+
+# Project-specific defaults. A missing key is false unless marked otherwise
+# in the shared development workflow.
+local:
+  auto_stage: false
+  auto_commit: false
+  amend_commit: false
+
+git:
+  fetch: true
+  switch_branch: true
+  create_branch: true
+  create_worktree: true
+  remove_clean_temporary_worktree: true
+  remove_force_worktree: false
+  stash: false
+  reset: false
+  discard_changes: false
+  rebase: false
+  force_push: false
+
+remote:
+  pull:
+    enabled: true
+    fast_forward_only: true
+  push:
+    enabled: false
+    issue_branch_only: true
+    first_push_requires_approval: true
+
+pull_request:
+  create: false
+  update: false
+  mark_ready: false
+  merge: false
+  enable_automerge: false
+
+linear:
+  read: true
+  update_issue_status: true
+  create_issue: true
+  update_issue: true
+  comment: true
+
+verification:
+  run: true
+  install_dependencies: true
